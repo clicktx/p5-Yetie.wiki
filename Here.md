@@ -1,1 +1,1 @@
-- __here__ admin/cusomers
+- __here__ admin/customers
