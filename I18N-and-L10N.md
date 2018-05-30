@@ -14,5 +14,5 @@
 - [Locale::Currency::Format - Perl functions for formatting monetary values - metacpan.org](https://metacpan.org/pod/Locale::Currency::Format)
 - [Locale::Currency - metacpan.org](https://metacpan.org/pod/Locale::Currency)
 
-### 都道府県
+### 都道府県/郵便番号
 - [最強のケンオールを求めて - Parse::JapanesePostalCode - Perl Advent Calendar Japan 2012 Hacker Track](http://perl-users.jp/articles/advent-calendar/2012/hacker/12)
