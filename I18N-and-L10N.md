@@ -1,3 +1,7 @@
-- BabelFish
-  - [nodeca/babelfish: human friendly i18n for javascript (node.js + browser)](https://github.com/nodeca/babelfish/)
-  - [Locale::Babelfish - Perl I18n using https://github.com/nodeca/babelfish format. - metacpan.org](https://metacpan.org/pod/Locale::Babelfish)
+# POSIX
+# CLDR
+
+- [i18next](https://github.com/i18next/i18next)
+  - 色々な環境やフレームワークで動くことを売りとしたライブラリ。
+- [BabelFish](https://github.com/nodeca/babelfish/)
+  - Perl module [Locale::Babelfish - Perl I18n using https://github.com/nodeca/babelfish format. - metacpan.org](https://metacpan.org/pod/Locale::Babelfish)
