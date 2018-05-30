@@ -1,3 +1,8 @@
+どこで実行するか
+- domain address のnew時
+  - 良くない。かなりの頻度で呼ばれる。無駄に実行回数が多くなる。
+- 
+
 # POSIX
 - autolocale
 [perl の locale 設定と autolocale - Perl Advent Calendar Japan 2011 Hacker Track](http://perl-users.jp/articles/advent-calendar/2011/hacker/6)
