@@ -1,6 +1,8 @@
 # POSIX
+
 # CLDR
 
+# ライブラリ
 - [i18next](https://github.com/i18next/i18next)
   - 色々な環境やフレームワークで動くことを売りとしたライブラリ。
 - [BabelFish](https://github.com/nodeca/babelfish/)
