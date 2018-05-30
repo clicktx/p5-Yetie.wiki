@@ -1,6 +1,7 @@
 # POSIX
 
 # CLDR
+- [CLDR::Number - Localized number formatters using the Unicode CLDR - metacpan.org](https://metacpan.org/pod/CLDR::Number)
 
 # ライブラリ
 - [i18next](https://github.com/i18next/i18next)
