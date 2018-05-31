@@ -1,7 +1,16 @@
-どこで実行するか
-- domain address のnew時
-  - 良くない。かなりの頻度で呼ばれる。無駄に実行回数が多くなる。
-- 
+### どこで実行するか
+- address objectを生成前にフォームの住所データをnormalizeする？
+- 加工はdomain層の役目？
+- そもそも海外の住所（欧米）には不要？
+- がっつりするなら[表記ゆれを吸収するAPI](https://github.com/clicktx/p5-Yetie/wiki/Nomalization/_edit#住所正規化api)もある（日本）
+
+##### 実装場所
+- Domain::Entity::Address
+  - new時
+    - 良くない。かなりの頻度で呼ばれる。無駄に実行回数が多くなる。
+  - object生成後にnormalize methodで自身を更新？
+- Service::Address 
+
 
 # POSIX
 - autolocale
@@ -19,3 +28,11 @@ Perl module
 ### 参考
 - 通貨、電話番号等を正規化できるライブラリ(Ruby)
 [hexorx/countries: All sorts of useful information about every country packaged as convenient little country objects. It includes data from ISO 3166 (countries and states/subdivisions ), ISO 4217 (currency), and E.164 (phone numbers).](https://github.com/hexorx/countries)
+
+# 住所正規化API
+- [Genavis 住所正規化（住所正規化コンバータ） | 国際航業株式会社](http://biz.kkc.co.jp/software/geo/addressmatch/)
+- [住所変換サービス（無料）](http://www.ncm-git.co.jp/service/addressconvert.html)
+- [ロケタッチの住所正規化APIを使ってコマンドラインから住所を正規化する - Days of Speed(2015-01-07)](http://www.nofuture.tv/diary/20150107.html)
+
+### その他
+- [【Ruby】住所を検出・分割するAPIが欲しいので作ってみた - Qiita](https://qiita.com/YSRKEN/items/5371e67950425ace6a73)
