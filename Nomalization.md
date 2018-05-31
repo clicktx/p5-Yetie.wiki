@@ -3,6 +3,9 @@
 - 加工はdomain層の役目？
 - そもそも海外の住所（欧米）には不要？
 - がっつりするなら[表記ゆれを吸収するAPI](https://github.com/clicktx/p5-Yetie/wiki/Nomalization/_edit#住所正規化api)もある（日本）
+- 住所の国別に処理を分ける必要性？
+- Yetie::Form::Validationを使えば良い？
+  - ネーミングが...Yetie::Validationにする？
 
 ##### 実装場所
 - Domain::Entity::Address
@@ -10,7 +13,7 @@
     - 良くない。かなりの頻度で呼ばれる。無駄に実行回数が多くなる。
   - object生成後にnormalize methodで自身を更新？
 - Service::Address 
-
+- Yetie::Form::Validation
 
 # POSIX
 - autolocale
