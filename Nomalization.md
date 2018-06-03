@@ -6,14 +6,32 @@
 - 住所の国別に処理を分ける必要性？
 - Yetie::Form::Validationを使えば良い？
   - ネーミングが...Yetie::Validationにする？
+- 住所登録するにはフォームを必ず使う。
+  - formのfilterで行うべき？
+  - filterで行う場合は国別処理が難しい
 
-##### 実装場所
+
+### 実装場所（案）
+
 - Domain::Entity::Address
   - new時
     - 良くない。かなりの頻度で呼ばれる。無駄に実行回数が多くなる。
   - object生成後にnormalize methodで自身を更新？
 - Service::Address 
 - Yetie::Form::Validation
+
+
+### 実装
+- 連続したスペースを1つに
+  - 全角スペースを半角に
+- ハイフンを統一
+- 全角英数を半角に
+- 全角記号を半角に
+- JP
+  - 半角カナを全角に
+  - ㈱㈲（株）（有）等を株式会社、有限会社に？または㈱㈲(株)(有)に？
+  - 全角記号のカッコも半角化？
+
 
 # POSIX
 - autolocale
