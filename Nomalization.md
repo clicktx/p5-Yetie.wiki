@@ -1,9 +1,10 @@
-### どこで実行するか
-- address objectを生成前にフォームの住所データをnormalizeする？
+### ブレスト
 - 加工はdomain層の役目？
+  - address domainに実装するとフォーム入力時と登録されるデータに相違が出る
 - そもそも海外の住所（欧米）には不要？
 - がっつりするなら[表記ゆれを吸収するAPI](https://github.com/clicktx/p5-Yetie/wiki/Nomalization/_edit#住所正規化api)もある（日本）
 - 住所の国別に処理を分ける必要性？
+- address objectを生成前にフォームの住所データをnormalizeする？
 - Yetie::Form::Validationを使えば良い？
   - ネーミングが...Yetie::Validationにする？
 - 住所登録するにはフォームを必ず使う。
